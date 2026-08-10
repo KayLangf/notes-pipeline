@@ -1,0 +1,15 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime logs (rotated archives too) — generated output, not source
+logs/*.log
+logs/*.log.*.gz
+
+# Never commit real secrets — only .env.example belongs in git
+.notes-pipeline.env
+
+# Local test/dev cruft
+.pytest_cache/
+.DS_Store
